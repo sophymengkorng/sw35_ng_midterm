@@ -5,9 +5,9 @@
 .card-body { padding: 1rem 1.15rem 1.15rem; }
 .card-label { color: #a79889; font-size: .67rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .card-title { font-size: 1rem; min-height: 3rem; }
-.card-text { color: #e7473f; font-size: 1.1rem; }
+.card-text { color: #000000; font-size: 1.1rem; }
 .card-footer-row { align-items: center; display: flex; justify-content: space-between; }
-.view-button { background: #24201c; border-radius: 10px; color: #fff; font-size: .75rem; font-weight: 700; margin-right: .5rem; padding: 0.5rem 1.5rem; transform: translateX(12px); }
+.view-button { background: #76775d; border-radius: 10px; color: #fff; font-size: .75rem; font-weight: 700; margin-right: .5rem; padding: 0.5rem 1.5rem; transform: translateX(12px); }
 .view-button:hover { background: #e7473f; color: #fff; }
 .view-button span { margin-left: .5rem; }
 .card-cols { display: grid; flex: 1; gap: 0.01rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); min-width: 0; width: 100%; max-width: 100%; box-sizing: border-box; }
